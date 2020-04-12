@@ -21,4 +21,5 @@
 ## Heavy Armor
 * Negates any dexterity bonuses
 * Reduces the character's walking speed
-* Is the only armor that can completely negate physical damage
+* Only armor that can completely negate physical damage
+* Used by tanks and heavy hitters
